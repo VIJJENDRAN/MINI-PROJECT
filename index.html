@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f2">
+  <meta name="description" content="Alex Morgan's personal portfolio: thoughtful design and useful digital experiences.">
+  <title>Alex Morgan — Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Alex Morgan, home">am<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="projects.html">Projects</a>
+        <a class="nav-contact" href="contact.html">Contact <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR OPPORTUNITIES</p>
+        <h1>Designing digital<br><span>with intention.</span></h1>
+        <p class="hero-intro">I’m Alex Morgan, a designer and front-end developer helping ambitious teams turn complex ideas into thoughtful digital products.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="projects.html">Explore my work <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="contact.html">Let’s talk <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-note"><span class="note-line"></span> Independent designer · Available worldwide</div>
+      </div>
+      <div class="hero-visual" aria-label="Illustrated profile card for Alex Morgan">
+        <div class="visual-shape shape-back"></div>
+        <div class="visual-shape shape-front">
+          <img class="portrait-image" src="images/profile.svg" alt="Original illustrated portrait created for this portfolio">
+          <div class="portrait-caption"><span>DESIGN<br>THINKING</span><span class="caption-star" aria-hidden="true">✳</span></div>
+        </div>
+        <div class="floating-tag tag-top"><span>✦</span> Strategy &amp; design</div>
+        <div class="floating-tag tag-bottom">Thoughtful by design <span aria-hidden="true">↗</span></div>
+        <span class="orbit orbit-one" aria-hidden="true"></span>
+        <span class="orbit orbit-two" aria-hidden="true"></span>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>DESIGN WITH INTENTION</span><i>✳</i><span>BUILD WITH CARE</span><i>✳</i><span>STAY CURIOUS</span><i>✳</i>
+        <span>DESIGN WITH INTENTION</span><i>✳</i><span>BUILD WITH CARE</span><i>✳</i><span>STAY CURIOUS</span><i>✳</i>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer container">
+    <a class="brand" href="index.html" aria-label="Alex Morgan, back to top">am<span>.</span></a>
+    <p>Designed with care <span aria-hidden="true">✳</span> © <span id="year"></span> Alex Morgan</p>
+    <a class="back-top" href="index.html">Back to top ↑</a>
+  </footer>
+</body>
+</html>
